@@ -8,8 +8,6 @@ El cliente podrá:
 
 * Menú de operaciones (Agregar proyectos, Listar proyectos, modificar plazo de vencimiento de los proyectos, eliminar proyectos)
 * Página de inicio (Mostrará nombre del usuario, listará los proyectos pendientes con su tiempo de vencimiento y sus tareas, se visualizará el ícono de configuración y el ícono de perfil)
-* Página de configuración
-* Página del perfil
 * Página que liste todos los proyectos en modo de tablero (cerrados y pendientes)
 * Agregar proyectos
 * Definir proyectos (Agregar descripción de proyectos, tareas y plazo de vencimiento)
