@@ -14,3 +14,4 @@
 | RQ10    | Eliminar tareas del proyecto mostrando una ventana de advertencia que dice que la tarea será eliminada de forma permanente | Usuario | Profesor |
 | RQ11    | Buscar y filtrar los proyectos, mediante una ventana en el dashboard llamada "Proyectos", de podrá filtrar por estado, fecha y nombre de proyecto | Usuario | Profesor |
 | RQ12    | Cerrar sesión del perfil mediante el dashboard en forma de botón | Usuario | Profesor |
+| RQ13    | Eliminar proyectos, se mostrará una ventana de advertencia informando que la acción no se puede deshacer| Usuario | Profesor |
