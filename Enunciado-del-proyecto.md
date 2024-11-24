@@ -6,14 +6,13 @@ Este sistema facilitará al cliente la planificación, ejecución y seguimiento 
 
 El cliente podrá:
 
-* Menú de operaciones (Agregar proyectos, Listar proyectos, modificar plazo de vencimiento de los proyectos, eliminar proyectos)
-* Página de inicio (Mostrará nombre del usuario, listará los proyectos pendientes con su tiempo de vencimiento y sus tareas, se visualizará el ícono de configuración y el ícono de perfil)
-* Página que liste todos los proyectos en modo de tablero (cerrados y pendientes)
+* Página de dashboard (Mostrará nombre del usuario, listará los proyectos pendientes con su tiempo de vencimiento y sus tareas, se visualizará el ícono de cerrar sesión)
+* Íconos que muestren los proyectos totales, proyectos pendientes, proyectos completados y proyectos atrasados.
 * Agregar proyectos
+* Agregar tareas
 * Definir proyectos (Agregar descripción de proyectos, tareas y plazo de vencimiento)
-* Modificar proyectos (Modificar descripción, modificar tareas y modificar plazo de vencimiento)
-* Eliminar proyectos (Se podrá eliminar proyectos cerrados, los pendientes, se eliminarán siempre y cuando se ejecute desde la cuenta administrador y no tenga tareas o plazo de vencimiento pendiente (si lo tiene, saldrá un aviso))
-* Consultar proyectos (Por nombre, fecha de creación, usuarios asignados)
-* Consultar tareas (Por nombre de proyecto, nombre de tarea, fecha de creación o usuarios asignados)
-* Modificar tareas (Modificar descripción y tiempo de vencimiento)
-* Eliminar tareas (Siempre y cuando estén cerradas, de lo contrario saldrá un aviso)
+* Modificar proyectos (Modificar descripción, modificar titulo y modificar plazo de vencimiento)
+* Eliminar proyectos (Se podrá eliminar proyectos cerrados y pendientes mostrando una ventana de advertencia)
+* Consultar proyectos (Por estado, por fecha y por nombre)
+* Consultar tareas (Por proyecto)
+* Eliminar tareas (saldrá un aviso)
