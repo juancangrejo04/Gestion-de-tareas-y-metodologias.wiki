@@ -12,3 +12,4 @@
 | [CU10](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU10) |Eliminar tareas          | Baja | Profesor |
 | [CU11](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU11) |Filtrar y buscar proyectos | Media| Profesor|
 | [CU12](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU12) |Cerrar sesión           | Media | Profesor|
+| [CU13](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU13) |Eliminar proyecto         | Media | Profesor|
