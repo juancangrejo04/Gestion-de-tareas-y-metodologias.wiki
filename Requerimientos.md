@@ -10,6 +10,6 @@
 | RQ06    | Crear nuevos proyectos a través del dashboard, el usuario deberá añadir un título del proyecto, un tiempo de vencimiento y una descripción | Usuario | Profesor |  
 | RQ07    | Crear tareas para asignarlas al proyecto creado anteriormente o a alguno ya existente | Usuario | Profesor |              
 | RQ08    | Modificar los proyectos creados en el perfil, en los que se podrá modificar el título, el tiempo de vencimiento y cambiar descripción. | Usuario | Profesor | 
-| RQ09    | Eliminar tareas del proyecto.| Usuario | Profesor |
-| RQ10    | Buscar y filtrar los proyectos | Usuario | Profesor |
-| RQ11    | Cerrar sesión | Usuario | Profesor |
+| RQ09    | Eliminar tareas del proyecto mostrando una ventana de advertencia que dice que la tarea será eliminada de forma permanente | Usuario | Profesor |
+| RQ10    | Buscar y filtrar los proyectos, mediante una ventana en el dashboard llamada "Proyectos", de podrá filtrar por estado, fecha y nombre de proyecto | Usuario | Profesor |
+| RQ11    | Cerrar sesión del perfil mediante el dashboard en forma de botón | Usuario | Profesor |
