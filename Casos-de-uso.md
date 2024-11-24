@@ -3,7 +3,7 @@
 | [CU01](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU01) |Crear cuenta de usuario  | Alta | Profesor |   
 | [CU02](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU02) |Autenticar al usuario| Alta | Profesor |
 | [CU03](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU03) |Restablecer la contraseña| Media | Profesor|
-| [CU04](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU06) |Cargar la información del perfil por medio del inicio de sesión | Media | Profesor|
+| [CU04](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU06) |Cargar la información del perfil | Media | Profesor|
 | [CU05](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU07) |Listar proyectos         | Media | Profesor|
 | [CU06](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU10) |Listar tareas            | Media | Profesor|
 | [CU07](https://github.com/juancangrejo04/Gestion-de-tareas-y-metodologias/wiki/CU10) |Crear Proyectos            | Media | Profesor|
