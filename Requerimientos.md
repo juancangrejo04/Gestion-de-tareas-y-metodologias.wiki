@@ -5,7 +5,7 @@
 | RQ01    | Crear una cuenta de usuario para cada persona que use el sistema, de forma que pueda disponer de las distintas funcionalidades de la aplicación. La cuenta va asociada con un nombre de usuario y una contraseña| Usuario | Profesor |
 | RQ02    | Autenticar a los usuarios del sistema mediante el uso de cuentas de usuario (con nombre de usuario y contraseña) | Usuario | Profesor |
 | RQ03    | Restablecer contraseña enviando un enlace de restablecimiento de contraseña al correo electronico creado en el perfil | Usuario | Profesor |
-| RQ04    | Cargar la información del perfil que inició sesión | Profesor
+| RQ04    | Cargar la información del perfil que inició sesión | Usuario | Profesor |
 | RQ05    | Listar los proyectos creados en el perfil de tal forma que se puedan ver cuántos proyectos hay en total (totales, pendientes, completados y atrasados) | Usuario | Profesor|
 | RQ06    | Listar las tareas del proyecto, deberá mostrarse en cada proyecto, deberá incluir la descripción de la tarea, el título y la fecha de entrega | Usuario | Profesor |  
 | RQ07    | Crear nuevos proyectos a través del dashboard, el usuario deberá añadir un título del proyecto, un tiempo de vencimiento y una descripción | Usuario | Profesor |  
